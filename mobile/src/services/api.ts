@@ -3,7 +3,7 @@ import AsyncStorage from '@react-native-async-storage/async-storage';
 const TOKEN_KEY = '@carecircle_token';
 const API_URL_KEY = '@carecircle_api_url';
 export const DEFAULT_API_URL =
-  process.env.EXPO_PUBLIC_API_URL || 'http://192.168.1.34:5001';
+  process.env.EXPO_PUBLIC_API_URL || 'https://carecircle-23ni.onrender.com';
 
 let cachedToken: string | null = null;
 let cachedUrl: string | null = null;
